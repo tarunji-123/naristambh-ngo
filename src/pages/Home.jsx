@@ -4,7 +4,7 @@ import Hero from '../components/Hero'
 import About from '../components/About'
 import Programs from '../components/Programs'
 import Impact from '../components/Impact'
-import Footer from '../components/Footer'
+import Gallery from '../components/Gallery'
 
 const Home = () => {
 
@@ -15,6 +15,7 @@ const Home = () => {
       <About />
       <Programs />
       <Impact />
+      <Gallery />
     </div>
   )
 }

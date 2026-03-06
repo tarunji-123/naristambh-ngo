@@ -23,14 +23,14 @@ const Hero = () => {
           alt="Women empowerment"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-gray-900/80 via-gray-900/70 to-gray-900/60"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-gray-900/70 via-gray-900/60 to-gray-900/50"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="min-h-screen flex items-center">
           <div className="max-w-4xl">
             {/* Badge */}
-            <div className="inline-flex items-center px-4 py-2 bg-emerald-100/90 backdrop-blur-sm text-emerald-800 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center px-4 py-2 bg-amber-100/90 backdrop-blur-sm text-amber-800 rounded-full text-sm font-semibold mb-6">
               <Heart className="w-4 h-4 mr-2" fill="currentColor" />
               Empowering Women • Supporting Children • Building Communities
             </div>
@@ -39,7 +39,7 @@ const Hero = () => {
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6">
               Transforming Lives,
               <br />
-              <span className="text-emerald-400">Building Hope</span>
+              <span className="text-amber-300">Building Hope</span>
             </h1>
 
             {/* Subheading */}
@@ -51,7 +51,7 @@ const Hero = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
-              <button className="group bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-8 py-4 rounded-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105 flex items-center justify-center" onClick={() => setIsDonationOpen(true)}>
+              <button className="group bg-gradient-to-r from-amber-500 to-orange-600 text-white px-8 py-4 rounded-lg font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105 flex items-center justify-center" onClick={() => setIsDonationOpen(true)}>
                 Make a Donation
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </button>
@@ -66,7 +66,7 @@ const Hero = () => {
               {stats.map((stat, index) => (
                 <div key={index} className="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
                   <div className="flex items-center mb-2">
-                    <stat.icon className="h-5 w-5 text-emerald-400 mr-2" />
+                    <stat.icon className="h-5 w-5 text-amber-300 mr-2" />
                     <div className="text-2xl font-bold text-white">{stat.value}</div>
                   </div>
                   <div className="text-sm text-gray-300">{stat.label}</div>

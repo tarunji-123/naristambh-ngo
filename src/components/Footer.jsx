@@ -32,7 +32,7 @@ const Footer = () => {
           {/* Organization Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-2 mb-6">
-              <div className="bg-gradient-to-r from-emerald-600 to-teal-600 p-2 rounded-lg">
+              <div className="bg-gradient-to-r from-amber-500 to-orange-600 p-2 rounded-lg">
                 <Users className="h-6 w-6 text-white" />
               </div>
               <div>
@@ -48,7 +48,7 @@ const Footer = () => {
                 <a
                   key={index}
                   href={social.href}
-                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-emerald-600 transition-colors duration-200"
+                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors duration-200"
                   aria-label={social.label}
                 >
                   <social.icon className="h-5 w-5" />
@@ -65,7 +65,7 @@ const Footer = () => {
                 <li key={index}>
                   <a
                     href={link.href}
-                    className="text-gray-300 hover:text-emerald-400 transition-colors duration-200"
+                    className="text-gray-300 hover:text-amber-400 transition-colors duration-200"
                   >
                     {link.name}
                   </a>
@@ -82,7 +82,7 @@ const Footer = () => {
                 <li key={index}>
                   <a
                     href={program.href}
-                    className="text-gray-300 hover:text-emerald-400 transition-colors duration-200"
+                    className="text-gray-300 hover:text-amber-400 transition-colors duration-200"
                   >
                     {program.name}
                   </a>
@@ -96,19 +96,19 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-6">Contact Us</h4>
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
-                <MapPin className="h-5 w-5 text-emerald-400 mt-1 flex-shrink-0" />
+                <MapPin className="h-5 w-5 text-amber-400 mt-1 flex-shrink-0" />
                 <div className="text-gray-300">
-                  <p>New Delhi,</p>
-                  <p>National Capital Territory</p>
-                  <p>India</p>
+                  <p>I-1791 Basement,</p>
+                  <p>CR Park New Delhi, 110019</p>
+                  <p>Delhi, India</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 text-emerald-400 flex-shrink-0" />
-                <span className="text-gray-300">+91 XXXXX XXXXX</span>
+                <Phone className="h-5 w-5 text-amber-400 flex-shrink-0" />
+                <span className="text-gray-300">+91 9810776604</span>
               </div>
               <div className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 text-emerald-400 flex-shrink-0" />
+                <Mail className="h-5 w-5 text-amber-400 flex-shrink-0" />
                 <span className="text-gray-300">info@naristambh.org</span>
               </div>
             </div>
@@ -120,9 +120,9 @@ const Footer = () => {
                 <input
                   type="email"
                   placeholder="Your email"
-                  className="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:border-emerald-500 text-white"
+                  className="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:border-amber-500 text-white"
                 />
-                <button className="bg-emerald-600 hover:bg-emerald-700 px-4 py-2 rounded-r-lg transition-colors duration-200">
+                <button className="bg-amber-600 hover:bg-amber-700 px-4 py-2 rounded-r-lg transition-colors duration-200">
                   <Mail className="h-5 w-5" />
                 </button>
               </div>
@@ -134,7 +134,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2024 Naristambh Foundation. All rights reserved. | Registered under Companies Act 2013
+              © 2025 Naristambh Foundation. All rights reserved. | Registered under Companies Act 2013
             </div>
             <div className="flex items-center text-gray-400 text-sm">
               Made with <Heart className="h-4 w-4 text-red-500 mx-1" fill="currentColor" /> for a better tomorrow

@@ -40,7 +40,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
       <div className="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto">
         <div className="p-6 border-b border-gray-200 flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-gradient-to-r from-amber-500 to-orange-600 rounded-full flex items-center justify-center">
               <Users className="w-5 h-5 text-white" />
             </div>
             <div>
@@ -69,7 +69,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                 name="name"
                 value={formData.name}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -83,7 +83,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                 name="email"
                 value={formData.email}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -100,7 +100,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                 name="phone"
                 value={formData.phone}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -116,7 +116,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                 onChange={handleInputChange}
                 min="16"
                 max="80"
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -159,7 +159,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
               name="program"
               value={formData.program}
               onChange={handleInputChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
             >
               <option value="general">General Volunteering</option>
               <option value="education">Education & Vocational Training</option>
@@ -179,7 +179,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
               name="availability"
               value={formData.availability}
               onChange={handleInputChange}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
               required
             >
               <option value="">Select your availability</option>
@@ -200,7 +200,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
               onChange={handleInputChange}
               rows={3}
               placeholder="Please describe your skills, expertise, or any special talents you can contribute..."
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
             />
           </div>
 
@@ -214,7 +214,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
               onChange={handleInputChange}
               rows={3}
               placeholder="Tell us about any previous volunteer work or community service..."
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
             />
           </div>
 
@@ -228,7 +228,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
               onChange={handleInputChange}
               rows={3}
               placeholder="Share your motivation and what you hope to achieve..."
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
               required
             />
           </div>
@@ -246,7 +246,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                   name="emergencyContact"
                   value={formData.emergencyContact}
                   onChange={handleInputChange}
-                  className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                  className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                   required
                 />
               </div>
@@ -259,7 +259,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
                   name="emergencyPhone"
                   value={formData.emergencyPhone}
                   onChange={handleInputChange}
-                  className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                   required
                 />
               </div>
@@ -270,7 +270,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
             <input
               type="checkbox"
               id="volunteer-terms"
-              className="w-4 h-4 text-blue-600 rounded"
+              className="w-4 h-4 text-amber-600 rounded"
               required
             />
             <label htmlFor="volunteer-terms" className="text-sm text-gray-600">
@@ -288,7 +288,7 @@ const VolunteerForm= ({ isOpen, onClose, programTitle }) => {
             </button>
             <button
               type="submit"
-              className="flex-1 px-6 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-lg hover:shadow-lg transition-all transform hover:scale-105"
+              className="flex-1 px-6 py-3 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-lg hover:shadow-lg transition-all transform hover:scale-105"
             >
               Submit Application
             </button>

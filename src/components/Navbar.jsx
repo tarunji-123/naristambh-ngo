@@ -43,7 +43,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <div className="bg-gradient-to-r from-emerald-600 to-teal-600 p-2 rounded-lg">
+            <div className="bg-gradient-to-r from-amber-500 to-orange-600 p-2 rounded-lg">
               <Users className="h-6 w-6 text-white" />
             </div>
             <div>
@@ -59,7 +59,7 @@ const Navbar = () => {
                 <div key={item.name} className="relative group">
                   <a
                     href={item.href}
-                    className={`${isScrolled ? 'text-gray-700 hover:text-emerald-600' : 'text-white hover:text-emerald-600'} px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200`}
+                    className={`${isScrolled ? 'text-gray-700 hover:text-amber-600' : 'text-white hover:text-amber-400'} px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200`}
                   >
                     Programs
                   </a>
@@ -69,7 +69,7 @@ const Navbar = () => {
                         <a
                           key={link.href}
                           href={link.href}
-                          className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-emerald-600"
+                          className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-amber-600"
                         >
                           {link.name}
                         </a>
@@ -81,14 +81,14 @@ const Navbar = () => {
                 <a
                   key={item.name}
                   href={item.href}
-                  className={`${isScrolled ? 'text-gray-700 hover:text-emerald-600' : 'text-white hover:text-emerald-600'} px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 relative group ${item.href === window.location.pathname ? 'text-emerald-600' : ''}`}
+                  className={`${isScrolled ? 'text-gray-700 hover:text-amber-600' : 'text-white hover:text-amber-400'} px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 relative group ${item.href === window.location.pathname ? 'text-amber-600' : ''}`}
                 >
                   {item.name}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 transition-all duration-200 group-hover:w-full"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-600 transition-all duration-200 group-hover:w-full"></span>
                 </a>
               )
             ))}
-            <button className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-200 transform hover:scale-105" onClick={() => setIsDonationOpen(true)}>
+            <button className="bg-gradient-to-r from-amber-500 to-orange-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-200 transform hover:scale-105" onClick={() => setIsDonationOpen(true)}>
               Donate Now
             </button>
           </div>
@@ -97,7 +97,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className={`${isScrolled ? 'text-gray-700 hover:text-emerald-600' : 'text-white hover:text-emerald-600'} p-2`}
+              className={`${isScrolled ? 'text-gray-700 hover:text-amber-600' : 'text-white hover:text-amber-400'} p-2`}
             >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -112,13 +112,13 @@ const Navbar = () => {
                 item.name === 'Programs' ? (
                   <div key={item.name} className="bg-white rounded-md">
                     <details>
-                      <summary className="text-gray-700 hover:text-emerald-600 px-3 py-2 rounded-md text-base font-medium cursor-pointer">Programs</summary>
+                      <summary className="text-gray-700 hover:text-amber-600 px-3 py-2 rounded-md text-base font-medium cursor-pointer">Programs</summary>
                       <div className="mt-1 space-y-1">
                         {programLinks.map((link) => (
                           <a
                             key={link.href}
                             href={link.href}
-                            className="block px-5 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-emerald-600"
+                            className="block px-5 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-amber-600"
                             onClick={() => setIsMenuOpen(false)}
                           >
                             {link.name}
@@ -131,14 +131,14 @@ const Navbar = () => {
                   <a
                     key={item.name}
                     href={item.href}
-                    className="text-gray-700 hover:text-emerald-600 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
+                    className="text-gray-700 hover:text-amber-600 block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {item.name}
                   </a>
                 )
               ))}
-              <button className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-200 mt-4" onClick={() => setIsDonationOpen(true)}>
+              <button className="w-full bg-gradient-to-r from-amber-500 to-orange-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition-all duration-200 mt-4" onClick={() => setIsDonationOpen(true)}>
                 Donate Now
               </button>
             </div>

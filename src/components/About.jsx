@@ -30,7 +30,7 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">
-            About <span className="text-emerald-600">Naristambh Foundation</span>
+            About <span className="text-theme-orange">Naristambh Foundation</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Established under the Companies Act 2013, we are committed to creating opportunities 
@@ -54,11 +54,11 @@ const About = () => {
               <p className="text-purple-800 font-semibold">
               </p>
             </div>
-            <div className="bg-emerald-50 p-6 rounded-lg border-l-4 border-emerald-500">
-              <p className="text-emerald-800 font-semibold">
+            <div className="bg-amber-50 p-6 rounded-lg border-l-4 border-amber-500">
+              <p className="text-amber-800 font-semibold">
                 "Every woman empowered, every child supported, every community strengthened."
               </p>
-              <p className="text-emerald-600 text-sm mt-2">- Our Founding Principle</p>
+              <p className="text-amber-600 text-sm mt-2">- Our Founding Principle</p>
             </div>
           </div>
           <div className="relative">
@@ -73,7 +73,7 @@ const About = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((feature, index) => (
             <div key={index} className="group bg-gray-50 p-6 rounded-xl hover:bg-white hover:shadow-lg transition-all duration-300">
-              <div className="w-12 h-12 bg-gradient-to-r from-emerald-600 to-teal-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <div className="w-12 h-12 bg-gradient-to-r from-amber-500 to-orange-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <feature.icon className="h-6 w-6 text-white" />
               </div>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">{feature.title}</h4>

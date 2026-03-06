@@ -45,7 +45,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
       <div className="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
         <div className="p-6 border-b border-gray-200 flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-gradient-to-r from-amber-500 to-orange-600 rounded-full flex items-center justify-center">
               <Heart className="w-5 h-5 text-white" fill="currentColor" />
             </div>
             <div>
@@ -75,8 +75,8 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                   onClick={() => handleAmountSelect(amount)}
                   className={`p-3 rounded-lg border-2 font-semibold transition-all ${
                     selectedAmount === amount
-                      ? 'border-emerald-500 bg-emerald-50 text-emerald-700'
-                      : 'border-gray-200 hover:border-emerald-300'
+                      ? 'border-amber-500 bg-amber-50 text-amber-700'
+                      : 'border-gray-200 hover:border-amber-300'
                   }`}
                 >
                   ₹{amount}
@@ -89,7 +89,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
               value={formData.amount}
               onChange={handleInputChange}
               placeholder="Enter custom amount"
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
               required
             />
           </div>
@@ -107,7 +107,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                   value="one-time"
                   checked={formData.donationType === 'one-time'}
                   onChange={handleInputChange}
-                  className="mr-3 text-emerald-600"
+                  className="mr-3 text-amber-600"
                 />
                 <div>
                   <div className="font-semibold">One-time</div>
@@ -121,7 +121,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                   value="monthly"
                   checked={formData.donationType === 'monthly'}
                   onChange={handleInputChange}
-                  className="mr-3 text-emerald-600"
+                  className="mr-3 text-amber-600"
                 />
                 <div>
                   <div className="font-semibold">Monthly</div>
@@ -143,7 +143,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                 name="name"
                 value={formData.name}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -157,7 +157,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                 name="email"
                 value={formData.email}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -174,7 +174,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                 name="phone"
                 value={formData.phone}
                 onChange={handleInputChange}
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
                 required
               />
             </div>
@@ -189,7 +189,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
                 value={formData.panCard}
                 onChange={handleInputChange}
                 placeholder="ABCDE1234F"
-                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+                className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
               />
             </div>
           </div>
@@ -204,7 +204,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
               value={formData.address}
               onChange={handleInputChange}
               rows={3}
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
               required
             />
           </div>
@@ -219,7 +219,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
               onChange={handleInputChange}
               rows={3}
               placeholder="Any special message or dedication..."
-              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
+              className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
             />
           </div>
 
@@ -227,7 +227,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
             <input
               type="checkbox"
               id="terms"
-              className="w-4 h-4 text-emerald-600 rounded"
+              className="w-4 h-4 text-amber-600 rounded"
               required
             />
             <label htmlFor="terms" className="text-sm text-gray-600">
@@ -245,7 +245,7 @@ const DonationForm = ({ isOpen, onClose, programTitle }) => {
             </button>
             <button
               type="submit"
-              className="flex-1 px-6 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 text-white rounded-lg hover:shadow-lg transition-all transform hover:scale-105"
+              className="flex-1 px-6 py-3 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-lg hover:shadow-lg transition-all transform hover:scale-105"
             >
               Proceed to Payment
             </button>
